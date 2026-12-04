@@ -1,0 +1,26 @@
+name: New skill idea
+description: A gap in the founder workflow the 13 skills don't cover
+title: "[Skill idea]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: The task
+      description: What you were doing when you wanted this skill.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What you do today instead
+      description: The tool, the spreadsheet, or the prompt you use now.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What the output should be
+      description: A scorecard, a table, a draft, a checklist. What would you do with it next?
+    validations:
+      required: true

@@ -1,0 +1,58 @@
+name: Something didn't work
+description: An install step failed, a skill didn't run, or the output was wrong
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-you-ran
+    attributes:
+      label: What you ran
+      description: The install commands you used, and the skill you called.
+      placeholder: |
+        /plugin marketplace add emotixco/claude-skills-founder
+        /plugin install founder@emotix
+        /founder:validate-idea "..."
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Paste the error, or describe what the skill produced instead.
+    validations:
+      required: true
+  - type: input
+    id: claude-version
+    attributes:
+      label: Claude Code version
+      description: The output of `claude --version`.
+      placeholder: "2.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: install-method
+    attributes:
+      label: Install method
+      options:
+        - Plugin marketplace
+        - Clone into ~/.claude/skills/founder
+        - Other (say which under "What you ran")
+    validations:
+      required: true
+  - type: dropdown
+    id: had-v1
+    attributes:
+      label: Did you have v1 in .claude/commands/founder/ before?
+      options:
+        - "No"
+        - "Yes"
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: invented-output
+    attributes:
+      label: Invented numbers, quotes or prices
+      description: If a skill invented a number, a quote, or a competitor price, paste that part. Those are bugs, and the eval suite in `evals/` is where the fix gets proven.
+    validations:
+      required: false
