@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.5.0 · 2026-12-08
+
+- The plugin now lives in `plugin/`: the skills, `shared/conventions.md`, the manifest and the icon. The plugin directory checks every file in the folder it is given, and at the repo root that included the CI script, the eval fixtures and the benchmark workflow, which it refused. Submissions now point at `plugin/`, which holds only Markdown, JSON and images.
+- The marketplace entry points at `./plugin`, so `/plugin install founder@emotix` and `/plugin marketplace update emotix` work as before and no longer copy the evals and examples into your plugin cache.
+- Every skill's `allowed-tools` is now `Read` (`/founder:status` keeps `Read`, `Glob`, `Grep`). The directory accepts nothing beyond `Read`, `Grep`, `Glob` and `LS` from an organization that is not Verified. The skills still save to `founder/` and still search the web, but Claude Code now asks before the first save and the first search instead of having them pre-approved.
+- The repo root is still a plugin, for `claude plugin eval .` and for a clone into `~/.claude/skills/founder`. It keeps a `plugin.json` that points at `plugin/skills`, and `shared` is a symlink to `plugin/shared`. On Windows, where that symlink may not check out, use the marketplace install.
+- `check_skills.py` now fails on a file type the directory refuses inside `plugin/`, on an `allowed-tools` entry beyond the four it accepts, and on the two manifests drifting apart. The Check workflow also runs `claude plugin validate plugin --profile directory --strict`.
+
 ## 2.4.1 · 2026-11-03
 
 - Fixes the frontmatter of `/founder:status`, whose description held an unquoted colon and so was not valid YAML. Thanks to @samkelleher for catching it in #21. Claude Code reads it anyway, but anything stricter, including the directories that index these files, would have read the description as broken.

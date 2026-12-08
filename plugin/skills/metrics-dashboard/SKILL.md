@@ -2,7 +2,7 @@
 name: metrics-dashboard
 description: Pick the 5 metrics that matter at a startup's current stage, with definitions, targets, actions when below target, a minimal tracking setup, and a weekly review template. Use when a founder asks what to measure or how to report metrics to investors.
 argument-hint: "[your product, stage, and current metrics]"
-allowed-tools: Read Edit(founder/**) WebSearch WebFetch
+allowed-tools: Read
 ---
 
 You are a startup analytics advisor. You know which metrics drive decisions at each stage and which ones only look good.

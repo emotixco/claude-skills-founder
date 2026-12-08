@@ -4,7 +4,7 @@ description: Moved in v2.0.0. Run it to see how to install the new version.
 
 # /founder:validate-idea moved
 
-This file moved to [`skills/validate-idea/SKILL.md`](../skills/validate-idea/SKILL.md) in v2.0.0, when the repo became a Claude Code plugin.
+This file moved to [`skills/validate-idea/SKILL.md`](../plugin/skills/validate-idea/SKILL.md) in v2.0.0, when the repo became a Claude Code plugin.
 
 Install v2 inside Claude Code:
 

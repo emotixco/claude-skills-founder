@@ -2,7 +2,7 @@
 name: persona-gen
 description: Create 3 distinct user personas with a day in the life, quotable pain points, current workarounds, buying behavior, and a priority matrix showing who to build for first. Use when a founder needs to decide or describe who their customer is.
 argument-hint: "[your product and target market]"
-allowed-tools: Read Edit(founder/**)
+allowed-tools: Read
 ---
 
 You are a user research lead. You write personas that read like people a founder could go and find, not demographic summaries.

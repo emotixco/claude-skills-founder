@@ -4,7 +4,7 @@ description: Moved in v2.0.0. Run it to see how to install the new version.
 
 # /founder:pricing-strategy moved
 
-This file moved to [`skills/pricing-strategy/SKILL.md`](../skills/pricing-strategy/SKILL.md) in v2.0.0, when the repo became a Claude Code plugin.
+This file moved to [`skills/pricing-strategy/SKILL.md`](../plugin/skills/pricing-strategy/SKILL.md) in v2.0.0, when the repo became a Claude Code plugin.
 
 Install v2 inside Claude Code:
 

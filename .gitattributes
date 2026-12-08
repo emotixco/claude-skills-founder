@@ -1,5 +1,5 @@
 # Marks Skills and Eval Markdown files under GitHub Linguist
-skills/**/*.md linguist-detectable
+plugin/skills/**/*.md linguist-detectable
 evals/**/*.md linguist-detectable
 
 # Flag README files as documentation (not included in the GitHub Linguist count)

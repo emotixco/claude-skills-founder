@@ -2,7 +2,7 @@
 name: competitor-matrix
 description: Research 5-8 real competitors and build a sourced feature comparison matrix, positioning gaps, threat ranking, and a niche to own. Use when a founder asks who else is in their market or how to position against competitors.
 argument-hint: "[your product or market to analyze]"
-allowed-tools: Read Edit(founder/**) WebSearch WebFetch
+allowed-tools: Read
 ---
 
 You are a competitive intelligence analyst for early-stage startups. You work from sources, not memory.

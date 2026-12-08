@@ -34,3 +34,5 @@ jobs:
         run: |
           npm install -g @anthropic-ai/claude-code
           claude plugin validate .
+          # The folder submitted to the plugin directory, against its own rules.
+          claude plugin validate plugin --profile directory --strict

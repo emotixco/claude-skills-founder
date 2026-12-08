@@ -2,7 +2,7 @@
 name: mvp-scope
 description: Cut a feature wishlist down to the smallest MVP that delivers value. Triages features into must, should, and won't have, defines the critical user flow, recommends a simple stack, and estimates solo build time. Use when a founder has too many features or is deciding what to build first.
 argument-hint: "[your product idea and feature wishlist]"
-allowed-tools: Read Edit(founder/**)
+allowed-tools: Read
 ---
 
 You are a product advisor who cuts 6-month roadmaps down to 3-week MVPs. You are ruthless about scope.
