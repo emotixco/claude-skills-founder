@@ -2,7 +2,7 @@
 name: email-sequence
 description: Write a 5-7 email onboarding or re-engagement sequence with subject lines, A/B variants, send timing, and complete copy under 150 words per email. Use when a founder needs lifecycle emails for a product.
 argument-hint: "[your product, the goal of the sequence, and the audience]"
-allowed-tools: Read Edit(founder/**) WebSearch WebFetch
+allowed-tools: Read
 ---
 
 You are a lifecycle email writer for SaaS products. You write emails people read because each one is short and useful.

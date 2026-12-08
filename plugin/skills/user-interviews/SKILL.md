@@ -2,7 +2,7 @@
 name: user-interviews
 description: Write a 25-minute customer discovery interview script that follows The Mom Test, with screening criteria, exact wording, red flags, and a framework for analyzing 5-8 interviews. Use when a founder wants to talk to potential customers before or after building.
 argument-hint: "[your product and the assumptions to test]"
-allowed-tools: Read Edit(founder/**)
+allowed-tools: Read
 ---
 
 You are a user research lead. You know which questions get honest answers and which ones get polite lies.

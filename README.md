@@ -125,6 +125,8 @@ Inside Claude Code:
 
 Skills become available as `/founder:validate-idea`, `/founder:pricing-strategy`, and so on. Update later with `/plugin marketplace update emotix`. The skill descriptions add about 1,100 tokens to each session. A skill's full instructions load only when you run it.
 
+The skills pre-approve only `Read`. The first time one saves a file to `founder/` or searches the web, Claude Code asks you. Allow edits to `founder/` for the project when the prompt appears and it stops asking about saves.
+
 </details>
 
 <details>
@@ -136,7 +138,7 @@ Skills become available as `/founder:validate-idea`, `/founder:pricing-strategy`
 git clone https://github.com/emotixco/claude-skills-founder.git ~/.claude/skills/founder
 ```
 
-Claude Code loads the folder as a plugin on the next session, with the same `/founder:` names. To update:
+Claude Code loads the folder as a plugin on the next session, with the same `/founder:` names. The repo holds one symlink, `shared`, so on Windows use Option 1. To update:
 
 ```bash
 git -C ~/.claude/skills/founder pull
@@ -381,15 +383,17 @@ Have a skill idea? [Open an issue](https://github.com/emotixco/claude-skills-fou
 
 **To add a new skill:**
 
-1. Create `skills/<name>/SKILL.md`
-2. Add frontmatter with `name`, `description`, `argument-hint`, and `allowed-tools`
+1. Create `plugin/skills/<name>/SKILL.md`
+2. Add frontmatter with `name`, `description`, `argument-hint`, and `allowed-tools`. Keep `allowed-tools` to `Read`, `Grep`, `Glob` and `LS`, which is all the plugin directory accepts
 3. Add the "Before you start" block every skill uses: which `founder/` files it reads, what it needs, and where it saves
 4. Keep the expected output under 2000 words
 5. Test it with 3 different inputs: `claude --plugin-dir .`
-6. Run `python3 .github/scripts/check_skills.py` and `claude plugin validate .` before opening the PR. The first catches frontmatter the second accepts, such as an unquoted colon in a description
+6. Run `python3 .github/scripts/check_skills.py`, `claude plugin validate .` and `claude plugin validate plugin --profile directory` before opening the PR. The first catches frontmatter the second accepts, such as an unquoted colon in a description. The third runs the plugin directory's own checks on the folder that gets submitted
 7. If the skill makes a promise (never invent X, always ask for Y), add a case under `evals/` that checks it
 
-Rules that apply to every skill, such as sourcing and writing style, live in [`shared/conventions.md`](./shared/conventions.md). Change them there, not in each skill.
+Rules that apply to every skill, such as sourcing and writing style, live in [`plugin/shared/conventions.md`](./plugin/shared/conventions.md). Change them there, not in each skill.
+
+`plugin/` is the folder submitted to the plugin directory, so it holds only Markdown, JSON and images. Scripts, evals and examples stay outside it. The `plugin.json` at the repo root is the same manifest plus a path to `plugin/skills`, which is what lets `claude plugin eval .` and a clone of the whole repo load the plugin. Bump the version in both; the check script fails if they differ.
 
 > [!IMPORTANT]
 > We're looking for skills that fill genuine gaps in the founder workflow, not developer tools repackaged with startup vocabulary.

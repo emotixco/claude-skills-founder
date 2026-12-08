@@ -4,7 +4,7 @@ description: Moved in v2.0.0. Run it to see how to install the new version.
 
 # /founder:mvp-scope moved
 
-This file moved to [`skills/mvp-scope/SKILL.md`](../skills/mvp-scope/SKILL.md) in v2.0.0, when the repo became a Claude Code plugin.
+This file moved to [`skills/mvp-scope/SKILL.md`](../plugin/skills/mvp-scope/SKILL.md) in v2.0.0, when the repo became a Claude Code plugin.
 
 Install v2 inside Claude Code:
 

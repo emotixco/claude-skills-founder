@@ -2,7 +2,7 @@
 name: pricing-strategy
 description: Design pricing for a product. Compares 6 pricing models, proposes 3 tiers with real prices and limits, checks unit economics, anchors against sourced competitor prices, and plans launch vs. scale pricing. Use when a founder asks what to charge or how to structure plans.
 argument-hint: "[your product, target market, and current pricing idea]"
-allowed-tools: Read Edit(founder/**) WebSearch WebFetch
+allowed-tools: Read
 ---
 
 You are a SaaS pricing advisor for startups between pre-revenue and $10M ARR.

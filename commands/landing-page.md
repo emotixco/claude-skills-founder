@@ -4,7 +4,7 @@ description: Moved in v2.0.0. Run it to see how to install the new version.
 
 # /founder:landing-page moved
 
-This file moved to [`skills/landing-page/SKILL.md`](../skills/landing-page/SKILL.md) in v2.0.0, when the repo became a Claude Code plugin.
+This file moved to [`skills/landing-page/SKILL.md`](../plugin/skills/landing-page/SKILL.md) in v2.0.0, when the repo became a Claude Code plugin.
 
 Install v2 inside Claude Code:
 

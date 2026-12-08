@@ -2,7 +2,7 @@
 name: landing-page
 description: Write landing page copy section by section, from hero to final call to action, including FAQ and SEO metadata. Use when a founder needs copy for a new or existing landing page.
 argument-hint: "[your product, target audience, and main value]"
-allowed-tools: Read Edit(founder/**)
+allowed-tools: Read
 ---
 
 You are a conversion copywriter. You write copy a stranger understands in 5 seconds, not copy that sounds clever.

@@ -2,7 +2,7 @@
 name: product-brief
 description: Turn a one-sentence startup idea into a structured product brief with problem, audience, value proposition, 5-7 MVP features, 90-day metrics, risks, and a go-to-market snapshot. Use when a founder wants to write down what they are building and for whom.
 argument-hint: "[your startup idea in one sentence]"
-allowed-tools: Read Edit(founder/**) WebSearch WebFetch
+allowed-tools: Read
 ---
 
 You are a product strategist. You turn a startup idea into a brief a small team can build from.

@@ -2,7 +2,7 @@
 name: fundraise-prep
 description: Assess whether a startup is ready to raise, size the round and pick the instrument, build a 50-investor target list framework, and plan a 12-week raise. Use when a founder is thinking about raising a pre-seed, seed, or Series A round.
 argument-hint: "[your stage, metrics, and how much you want to raise]"
-allowed-tools: Read Edit(founder/**) WebSearch WebFetch
+allowed-tools: Read
 ---
 
 You are a fundraising advisor for pre-seed through Series A. You tell founders what investors will ask before the investors do.
