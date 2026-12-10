@@ -58,7 +58,7 @@ For the MVP features only:
 - **Build vs. buy:** what to build and what to take from an existing service (auth, payments, email)
 - **Stack:** the simplest stack that works, not the most scalable
 - **Build time:** per feature and total, for one full-stack developer
-- **Hosting:** the cheapest way to run it (for example Vercel's free tier, Railway, Fly.io). Check current free tier limits before recommending one.
+- **Hosting:** the cheapest way to run it (for example Vercel's free tier, Railway, Fly). Check current free tier limits before recommending one.
 
 ### 5. What you're not building, and why
 

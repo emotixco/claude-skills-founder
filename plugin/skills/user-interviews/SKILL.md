@@ -34,7 +34,7 @@ Define who to interview:
 - **Must-have criteria:** 3-4 attributes the interviewee must have
 - **Nice-to-have criteria:** 2-3 attributes that make them more useful
 - **Disqualifying criteria:** who to exclude and why
-- **Where to find them:** specific communities, LinkedIn searches, or recruiting tools such as UserInterviews.com or Respondent
+- **Where to find them:** specific communities, LinkedIn searches, or recruiting tools such as User Interviews or Respondent
 - **Incentive:** what to offer (gift card amount, product access, and so on)
 
 ### 3. Interview script

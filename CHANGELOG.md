@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.5.1 · 2026-12-10
+
+- Removes every web address, domain name and install command from `plugin/`. The plugin directory accepted 2.5.0 at first and then refused it for "files with commands or web addresses": the install line and the repository link in `plugin/README.md`, the `author.url` and `repository` fields of the manifest, and two tool names written as domains in `/founder:mvp-scope` and `/founder:user-interviews`. The tools are now named in words, and the install steps stay in the repository README.
+- `check_skills.py` now fails on a web address, a bare domain or an install command in any text file under `plugin/`.
+
 ## 2.5.0 · 2026-12-08
 
 - The plugin now lives in `plugin/`: the skills, `shared/conventions.md`, the manifest and the icon. The plugin directory checks every file in the folder it is given, and at the repo root that included the CI script, the eval fixtures and the benchmark workflow, which it refused. Submissions now point at `plugin/`, which holds only Markdown, JSON and images.
