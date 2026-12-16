@@ -23,7 +23,7 @@
 <br />
 
 <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square&labelColor=18181b&color=6172f3" alt="MIT License" /></a>
-<a href="#skills"><img src="https://img.shields.io/badge/skills-14-blue?style=flat-square&labelColor=18181b&color=8b5cf6" alt="14 Skills" /></a>
+<a href="#skills"><img src="https://img.shields.io/badge/skills-15-blue?style=flat-square&labelColor=18181b&color=8b5cf6" alt="15 Skills" /></a>
 <a href="https://docs.anthropic.com/en/docs/claude-code"><img src="https://img.shields.io/badge/Claude_Code-compatible-blue?style=flat-square&labelColor=18181b&color=d4a574" alt="Claude Code" /></a>
 <a href="https://github.com/emotixco/claude-skills-founder/stargazers"><img src="https://img.shields.io/github/stars/emotixco/claude-skills-founder?style=flat-square&labelColor=18181b&color=6172f3" alt="GitHub Stars" /></a>
 <a href="https://www.skillsdirectory.com/skills/emotixco-validate-idea"><img src="https://www.skillsdirectory.com/api/skills/emotixco-validate-idea/badge" alt="Security grade A on Skills Directory" /></a>
@@ -82,6 +82,7 @@ We built these at [Emotix](https://emotix.az?utm_source=github&utm_medium=oss&ut
 | `/pitch-deck` | 12-slide outline with per-slide content |
 | `/fundraise-prep` | Readiness assessment + investor targeting + 12-week timeline |
 | `/metrics-dashboard` | The 5 metrics that actually matter at your stage |
+| `/revenue-reconciliation` | Two reports disagree on the same money; closes the gap line by line |
 | `/status` | Where the company stands, read back from the `founder/` folder |
 
 </td>
@@ -310,6 +311,15 @@ Interview script that follows The Mom Test: no leading questions, no hypothetica
 <br />
 
 Defines exactly 5 metrics tailored to your stage (not 15 vanity metrics). Each has a definition, target, and specific action if below target. Weekly review template + investor-ready benchmarks.
+
+</details>
+
+<details>
+<summary><strong>/revenue-reconciliation</strong> · two numbers that should match</summary>
+
+<br />
+
+Takes two reports that disagree on the same money (a payment dashboard, the bank, the books, a spreadsheet) and makes the gap explainable. Puts both numbers on the same fields so they are comparable, checks the usual causes in order (concept, period cut, payout timing, fees, refunds, tax, currency, prepaid plans), then builds a bridge that starts at one number and lands on the other with a signed line and a source for every difference. An unexplained gap stays open with what to pull, never an invented split. Names the owning system and the one definition to reuse from then on.
 
 </details>
 

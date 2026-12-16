@@ -1,6 +1,6 @@
 # founder
 
-14 skills for startup founders: idea validation, competitor research, pricing, MVP scope, go-to-market, pitch decks, and fundraising.
+15 skills for startup founders: idea validation, competitor research, pricing, MVP scope, go-to-market, pitch decks, fundraising, and revenue reconciliation.
 
 Each skill saves its output to a `founder/` folder in your project and reads what earlier skills saved, so `/founder:pricing-strategy` reuses the competitor prices `/founder:competitor-matrix` already sourced. `/founder:status` reads that folder back and says what is decided, what has gone stale, and which skill to run next.
 
