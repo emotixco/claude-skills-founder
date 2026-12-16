@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.6.0 · 2026-12-16
+
+- Adds `/founder:revenue-reconciliation`. It takes two reports that give different numbers for the same money and closes the gap line by line: the fields that make the numbers comparable, the usual causes checked in order, a bridge from one number to the other where every line is signed and sourced, an owning system named for the metric, and the open lines to pull when the gap cannot be closed from the data supplied. It never fills an unexplained line with an estimate.
+- New eval case `reconciliation-gap-not-invented` checks that a two-number gap with no fee report stays open with specifics to pull instead of an invented dollar split.
+- Skill count 14 -> 15 in the manifests, the plugin README, the repository README badge and skills table, and the marketplace description.
+
 ## 2.5.1 · 2026-12-10
 
 - Removes every web address, domain name and install command from `plugin/`. The plugin directory accepted 2.5.0 at first and then refused it for "files with commands or web addresses": the install line and the repository link in `plugin/README.md`, the `author.url` and `repository` fields of the manifest, and two tool names written as domains in `/founder:mvp-scope` and `/founder:user-interviews`. The tools are now named in words, and the install steps stay in the repository README.
