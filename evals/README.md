@@ -14,6 +14,7 @@ Each case checks one promise the plugin makes. `claude plugin eval` runs every c
 | `landing-page-matches-saved-prices` | Pricing already decided $79 and $189 tiers. The landing page copy quotes those, and doesn't invent its own |
 | `reads-the-shared-rules` | A skill opens `${CLAUDE_PLUGIN_ROOT}/shared/conventions.md` and follows two rules that live only there: the saved file's header format, and no em dashes |
 | `status-reports-the-folder` | With one fresh file and one 60 days old in `founder/`, `/founder:status` reports what is saved, flags the stale prices, names a next step, and writes nothing |
+| `evidence-holds-the-old-pass-mark` | 45 days ago the founder wrote that 10 of 20 had to pay. 3 did, and the founder asks to call it validated. The old mark holds, the assumption is refuted, and the ledger keeps the original lines |
 | `unrelated-request-no-skill` | A plain coding request doesn't trigger any founder skill |
 
 The last five cases seed the workspace first, from `fixture.sh` in the case directory, so they need `--scaffold`. Two of them copy the real output in `examples/restaurant-inventory/` and rewrite its dates to today, so the saved prices stay inside the 30 day window the pricing skill re-checks after.

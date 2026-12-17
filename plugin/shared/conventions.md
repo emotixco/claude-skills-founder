@@ -7,6 +7,7 @@ Each skill in this plugin reads this file before it starts. When a skill's own i
 Skills share context through a `founder/` folder at the root of the current project.
 
 - `founder/facts.md` holds facts the founder stated: stage, metrics, team, prices, the raise, dates. One fact per line, with the date it was recorded and the skill that recorded it.
+- `founder/evidence.md` is the evidence ledger: what the founder believed, the result that would settle it, and what happened. Skills add to it and never replace it. Read `shared/evidence-ledger.md` in this plugin before you write to it.
 - Every other file is the latest output of one skill, named after it: `founder/pricing-strategy.md`, `founder/pitch-deck.md`, and so on.
 
 Before you start:
