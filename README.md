@@ -23,7 +23,7 @@
 <br />
 
 <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square&labelColor=18181b&color=6172f3" alt="MIT License" /></a>
-<a href="#skills"><img src="https://img.shields.io/badge/skills-14-blue?style=flat-square&labelColor=18181b&color=8b5cf6" alt="14 Skills" /></a>
+<a href="#skills"><img src="https://img.shields.io/badge/skills-15-blue?style=flat-square&labelColor=18181b&color=8b5cf6" alt="15 Skills" /></a>
 <a href="https://docs.anthropic.com/en/docs/claude-code"><img src="https://img.shields.io/badge/Claude_Code-compatible-blue?style=flat-square&labelColor=18181b&color=d4a574" alt="Claude Code" /></a>
 <a href="https://github.com/emotixco/claude-skills-founder/stargazers"><img src="https://img.shields.io/github/stars/emotixco/claude-skills-founder?style=flat-square&labelColor=18181b&color=6172f3" alt="GitHub Stars" /></a>
 <a href="https://www.skillsdirectory.com/skills/emotixco-validate-idea"><img src="https://www.skillsdirectory.com/api/skills/emotixco-validate-idea/badge" alt="Security grade A on Skills Directory" /></a>
@@ -56,6 +56,7 @@ We built these at [Emotix](https://emotix.az?utm_source=github&utm_medium=oss&ut
 | `/competitor-matrix` | Feature comparison + positioning gaps |
 | `/persona-gen` | 3 personas with priority matrix |
 | `/user-interviews` | Mom Test script + analysis framework |
+| `/evidence` | Your results, graded against the pass marks you set |
 
 </td>
 <td width="50%">
@@ -99,6 +100,7 @@ founder/
 ├── facts.md               # what you told the skills: stage, metrics, team, the raise
 ├── validate-idea.md
 ├── competitor-matrix.md
+├── evidence.md            # what you believed, the bar you set, what happened. Never overwritten
 ├── pricing-strategy.md
 └── ...
 ```
@@ -175,6 +177,12 @@ Open Claude Code and type any skill with your context:
 
 ```bash
 > /founder:pitch-deck Pre-seed raise, $500K, AI competitor analysis for founders, 200 beta users, $2K MRR
+```
+
+When the interviews or the pre-sale are done:
+
+```bash
+> /founder:evidence We called 20 owners. 3 paid the deposit, most of the rest said they love it
 ```
 
 Later, when the folder has something in it:
@@ -301,6 +309,17 @@ Copy for every section: hero, problem, solution, how it works, social proof, pri
 <br />
 
 Interview script that follows The Mom Test: no leading questions, no hypotheticals. Includes screening criteria, problem exploration, solution exploration, and a reaction phase. Analysis framework for synthesizing 5-8 interviews.
+
+</details>
+
+<details>
+<summary><strong>/evidence</strong> · did it turn out to be true?</summary>
+
+<br />
+
+Takes your interview notes, pre-sale results or launch numbers and grades each assumption against the pass mark you wrote down before you had the result: confirmed, refuted, mixed, or untested. Compliments and "I would definitely use that" don't count. It says whether the earlier build, pivot or kill verdict still stands, lists which saved files rest on a belief that failed, and sets the mark for the next test.
+
+`/validate-idea` and `/user-interviews` write those marks to `founder/evidence.md`. Skills add to that file and never replace it, so the bar you set in March is still there in June.
 
 </details>
 

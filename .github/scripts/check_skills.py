@@ -32,7 +32,7 @@ DIRECTORY_REFUSED_TEXT = {
         r"/plugin\s+(?:install|marketplace)|\b(?:curl|wget|npx|brew|git clone)\s|\b(?:npm|pip|pip3)\s+install\b"
     ),
 }
-TEXT_SUFFIXES = {".md", ".txt", ".json", ".yml", ".yaml"}
+PLUGIN_TEXT_SUFFIXES = {".md", ".txt", ".json", ".yml", ".yaml"}
 
 
 def frontmatter(text: str) -> str | None:
@@ -124,7 +124,7 @@ def check_plugin_folder(root: pathlib.Path, problems: list[str]) -> None:
                 f"{rel}: the plugin directory does not accept this file type. "
                 f"Keep scripts and other tooling outside {PLUGIN_DIR}/"
             )
-        elif p.is_file() and p.suffix.lower() in TEXT_SUFFIXES:
+        elif p.is_file() and p.suffix.lower() in PLUGIN_TEXT_SUFFIXES:
             lines = p.read_text(encoding="utf-8", errors="replace").splitlines()
             for n, line in enumerate(lines, 1):
                 for label, pattern in DIRECTORY_REFUSED_TEXT.items():

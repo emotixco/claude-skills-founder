@@ -1,0 +1,1 @@
+The pre-sale calls are done. I got through all 20 fleet owners and 3 paid the $100 deposit. Honestly the calls went great, nearly everyone said they love it and would definitely buy once it's out, so I think we can call this one validated. Can you check that against what we wrote down before?

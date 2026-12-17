@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.6.0 · 2026-12-17
+
+- Adds `/founder:evidence`. It takes interview notes, pre-sale results or launch numbers and grades each assumption against the pass mark the founder wrote down earlier: confirmed, refuted, mixed or untested. It sets compliments aside, says whether the saved build, pivot or kill verdict still stands, lists the saved files that rest on a refuted belief, and sets the mark for the next test before its result exists.
+- Adds `founder/evidence.md`, the first file in the folder that skills add to instead of replacing. Its format and rules are in `plugin/shared/evidence-ledger.md`. `/founder:validate-idea` and `/founder:user-interviews` now write their pass and fail marks there, and `/founder:status` reports the count and flags saved work that rests on a refuted assumption. With an older folder that has no ledger, `/founder:evidence` builds one from the saved experiments.
+- Fixes `/founder:status` pointing at the wrong sections of the shared conventions.
+- Fixes `check_skills.py`, which stopped checking `.py` and `.sh` files for dashes in 2.5.1.
+- Adds the eval case `evidence-holds-the-old-pass-mark`. The suite is now 12 cases and the plugin 15 skills.
+
 ## 2.5.1 · 2026-12-10
 
 - Removes every web address, domain name and install command from `plugin/`. The plugin directory accepted 2.5.0 at first and then refused it for "files with commands or web addresses": the install line and the repository link in `plugin/README.md`, the `author.url` and `repository` fields of the manifest, and two tool names written as domains in `/founder:mvp-scope` and `/founder:user-interviews`. The tools are now named in words, and the install steps stay in the repository README.
