@@ -24,10 +24,11 @@ PLUGIN_DIR = "plugin"  # the folder submitted to the plugin directory
 # What the directory accepts from an organization that is not Verified.
 DIRECTORY_SUFFIXES = {".md", ".txt", ".json", ".yml", ".yaml", ".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico"}
 DIRECTORY_TOOLS = {"Read", "Grep", "Glob", "LS"}
-# The directory refuses a web address, a bare domain or an install command in any submitted file.
+# The directory refuses a web address, a bare domain, an install command or a code block in any submitted file.
 DIRECTORY_REFUSED_TEXT = {
     "a web address": re.compile(r"https?://|\bwww\."),
     "a domain name": re.compile(r"\b[A-Za-z0-9-]+\.(?:com|io|co|app|org|net|ai|dev|so|me|xyz)\b"),
+    "a code block": re.compile(r"^\s*(?:```|~~~)"),
     "an install or download command": re.compile(
         r"/plugin\s+(?:install|marketplace)|\b(?:curl|wget|npx|brew|git clone)\s|\b(?:npm|pip|pip3)\s+install\b"
     ),

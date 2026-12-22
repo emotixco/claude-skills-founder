@@ -404,7 +404,7 @@ Have a skill idea? [Open an issue](https://github.com/emotixco/claude-skills-fou
 
 1. Create `plugin/skills/<name>/SKILL.md`
 2. Add frontmatter with `name`, `description`, `argument-hint`, and `allowed-tools`. Keep `allowed-tools` to `Read`, `Grep`, `Glob` and `LS`, which is all the plugin directory accepts
-3. Add the "Before you start" block every skill uses: which `founder/` files it reads, what it needs, and where it saves
+3. Add the "Before you start" block every skill uses: which `founder/` files it reads, what it needs, and where it saves. Write templates as plain lists: the plugin directory refuses fenced code blocks, web addresses and install commands anywhere in `plugin/`
 4. Keep the expected output under 2000 words
 5. Test it with 3 different inputs: `claude --plugin-dir .`
 6. Run `python3 .github/scripts/check_skills.py`, `claude plugin validate .` and `claude plugin validate plugin --profile directory` before opening the PR. The first catches frontmatter the second accepts, such as an unquoted colon in a description. The third runs the plugin directory's own checks on the folder that gets submitted

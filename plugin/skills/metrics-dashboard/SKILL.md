@@ -68,18 +68,15 @@ Check each tool's current free tier and link its pricing page.
 
 A template for every Monday:
 
-```
-Week of: ___
-Active users: ___ (last week: ___)
-[Metric 2]: ___ (target: ___)
-[Metric 3]: ___ (target: ___)
-[Metric 4]: ___ (target: ___)
-[Metric 5]: ___ (target: ___)
-
-What worked: ___
-What didn't: ___
-One thing to try this week: ___
-```
+- Week of: ___
+- Active users: ___ (last week: ___)
+- [Metric 2]: ___ (target: ___)
+- [Metric 3]: ___ (target: ___)
+- [Metric 4]: ___ (target: ___)
+- [Metric 5]: ___ (target: ___)
+- What worked: ___
+- What didn't: ___
+- One thing to try this week: ___
 
 ### 6. Investor-ready metrics
 

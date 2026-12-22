@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.6.1 · 2026-12-22
+
+- Removes the three fenced code blocks from `plugin/`: the weekly review template in `/founder:metrics-dashboard`, the user flow template in `/founder:mvp-scope`, and the example in `shared/evidence-ledger.md`. The plugin directory refused 2.6.0 for "text changed in a plugin with commands" and named those three blocks, so 2.6.0 never went live there and directory installs stayed on 2.5.1. The templates are now plain lists, and the ledger format is described line by line.
+- `check_skills.py` now fails on a fenced code block in any text file under `plugin/`.
+
 ## 2.6.0 · 2026-12-17
 
 - Adds `/founder:evidence`. It takes interview notes, pre-sale results or launch numbers and grades each assumption against the pass mark the founder wrote down earlier: confirmed, refuted, mixed or untested. It sets compliments aside, says whether the saved build, pivot or kill verdict still stands, lists the saved files that rest on a refuted belief, and sets the mark for the next test before its result exists.

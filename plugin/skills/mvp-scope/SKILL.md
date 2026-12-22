@@ -43,12 +43,10 @@ Then list the features that make this possible: 3-6, no more.
 
 The critical path, from signup to value:
 
-```
-Step 1: User arrives at [landing page / app]
-Step 2: User [action]
-Step 3: User sees [result / value]
-Step 4: User [conversion action: share, save, upgrade]
-```
+- Step 1: User arrives at [landing page / app]
+- Step 2: User [action]
+- Step 3: User sees [result / value]
+- Step 4: User [conversion action: share, save, upgrade]
 
 Each step should take under 60 seconds. If the flow needs more than 5 steps, it's too complex for an MVP.
 
